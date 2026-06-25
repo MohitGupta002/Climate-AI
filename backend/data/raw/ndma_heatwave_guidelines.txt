@@ -1,0 +1,79 @@
+NDMA National Guidelines for Heatwave Management
+
+SOURCE: National Disaster Management Authority (NDMA), Government of India — Heat Wave Guidelines 2016 (Updated 2024)
+CATEGORY: government_guidelines
+
+HEATWAVE DEFINITION AND THRESHOLDS (INDIA)
+A heatwave is declared when:
+- Plains: Maximum temperature reaches ≥40°C AND is 4.5°C or more above normal
+- Coastal stations: Maximum temperature reaches ≥37°C AND is 4.5°C or more above normal
+- Hills: Maximum temperature reaches ≥30°C AND is 4.5°C or more above normal
+- Severe Heatwave: Departure from normal is ≥6.5°C
+
+WHO IS MOST AT RISK
+- Elderly people (especially those living alone)
+- Children under 5 years
+- Outdoor workers (farmers, construction workers, daily wage laborers)
+- People with chronic illnesses (heart disease, diabetes, respiratory conditions)
+- People living without air conditioning or adequate ventilation
+- Homeless populations
+
+HEAT HEALTH ALERT COLORS
+- GREEN: No heat risk, normal conditions
+- YELLOW: Hot day expected, be cautious. Temperature 37–40°C.
+- ORANGE: Heatwave conditions. Temperature 40–45°C. Avoid outdoor work 11AM–4PM.
+- RED: Severe heatwave. Temperature ≥45°C. Emergency conditions.
+
+DO'S DURING A HEATWAVE
+- Drink water or ORS (Oral Rehydration Salts) regularly even if not thirsty
+- Stay indoors or in the shade between 11 AM and 4 PM
+- Wear lightweight, light-colored, loose cotton clothing
+- Use damp cloth to wipe face and neck
+- Apply sunscreen (SPF 30+) when going outdoors
+- Eat small, light meals; avoid heavy, protein-rich food
+- Keep your home cool with curtains, fans, and cross-ventilation
+- Check on elderly neighbors, relatives, and vulnerable people
+- Keep pets in cool areas with adequate water
+
+DON'TS DURING A HEATWAVE
+- Do not leave children or pets in parked vehicles
+- Do not consume alcohol, sugary drinks, or caffeinated beverages
+- Do not exercise or work outdoors during peak heat hours (11AM–4PM)
+- Do not ignore heat-related illness symptoms
+
+HEAT-RELATED ILLNESSES AND FIRST AID
+
+Heat Cramps (Mild):
+- Symptoms: Muscle cramps, heavy sweating
+- First Aid: Move to cool area, drink ORS or electrolyte drink, rest
+
+Heat Exhaustion (Moderate):
+- Symptoms: Heavy sweating, weakness, pale skin, fast/weak pulse, nausea, fainting
+- First Aid: Move to cool place, loosen clothing, apply cool wet cloths, sip water
+
+Heat Stroke (Severe — EMERGENCY):
+- Symptoms: Body temperature ≥40°C, hot/dry skin, rapid strong pulse, confusion, loss of consciousness
+- First Aid: Call 108 immediately. Move to cool area. Cool with ice packs to armpits, groin, neck. Do NOT give water to unconscious person.
+
+GOVERNMENT HEAT ACTION PLANS
+- NDMA has developed the National Heat Action Plan (2023) with state-wise implementation
+- State Heat Action Plans (HAPs): Gujarat, Odisha, Telangana, Rajasthan have advanced HAPs
+- Early Warning System: IMD issues 5-day heatwave forecasts to state disaster authorities
+- Inter-agency coordination: NDMA, Ministry of Health, IMD, State DMAs
+
+COMMUNITY MEASURES
+- Setting up cooling centers in public buildings (schools, panchayat offices)
+- Distributing ORS packets in slums and rural areas
+- Training ASHA workers and community health workers for heat stroke response
+- Tree plantation drives for shade and urban cooling
+- Painting roofs white (cool roofs) to reflect solar radiation
+
+EMERGENCY CONTACTS
+- NDMA Emergency Helpline: 1078
+- National Emergency Number: 112
+- Ambulance: 108
+
+NAPCC NATIONAL HEAT MISSION (Proposed under NAPCC review)
+- India's National Action Plan on Climate Change includes a Solar Mission and Water Mission
+- Heat-related provisions under the National Mission for Enhanced Energy Efficiency
+- State Action Plans on Climate Change (SAPCCs) must include heat risk provisions

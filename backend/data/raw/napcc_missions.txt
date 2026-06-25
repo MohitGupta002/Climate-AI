@@ -1,0 +1,88 @@
+India's National Action Plan on Climate Change (NAPCC) — Eight National Missions
+
+SOURCE: Government of India, Ministry of Environment, Forest and Climate Change — NAPCC 2008 (Updated)
+CATEGORY: government_policy
+
+OVERVIEW
+India launched the National Action Plan on Climate Change (NAPCC) in 2008 under Prime Minister's Council on Climate Change. The plan outlines 8 National Missions covering renewable energy, water, agriculture, forests, and sustainable habitats.
+
+MISSION 1: NATIONAL SOLAR MISSION (Now PM Surya Ghar)
+- Target: 450 GW renewable energy by 2030 (175 GW solar + 275 GW others)
+- Solar energy to reduce coal dependence and CO2 emissions
+- Solar panels on residential rooftops through PM Surya Ghar: Muft Bijli Yojana
+- Benefit: Up to 300 units free electricity per month for 1 crore households
+- How to apply: pmsuryaghar.gov.in
+
+MISSION 2: NATIONAL MISSION FOR ENHANCED ENERGY EFFICIENCY (NMEEE)
+- Promotes energy conservation across industries, buildings, and appliances
+- Bureau of Energy Efficiency (BEE) star ratings for appliances
+- Perform, Achieve and Trade (PAT) scheme for industrial energy efficiency
+- Energy Conservation Building Code (ECBC) for green buildings
+
+MISSION 3: NATIONAL MISSION ON SUSTAINABLE HABITAT
+- Green buildings, sustainable urban planning, public transport
+- Atal Mission for Rejuvenation and Urban Transformation (AMRUT) 2.0
+- Smart Cities Mission: 100 cities with digital and green infrastructure
+- Waste management and recycling initiatives
+
+MISSION 4: NATIONAL WATER MISSION
+- Goal: 20% improvement in water use efficiency by 2031
+- Integrated water resource management
+- Atal Bhujal Yojana: Groundwater management in 7 states
+- Jal Jeevan Mission: Tap water to every rural household
+- Har Ghar Jal: Piped water supply to 19.17 crore rural households
+
+MISSION 5: NATIONAL MISSION FOR SUSTAINING THE HIMALAYAN ECOSYSTEM
+- Protect Himalayan glaciers, rivers, and biodiversity
+- Monitor snow cover and glacial retreat
+- Sustainable tourism in Himalayan states
+- Strengthen weather and flood monitoring in headwater regions
+
+MISSION 6: NATIONAL MISSION FOR A GREEN INDIA (GIM)
+- Target: Increase forest and tree cover on 5 million hectares by 2030
+- Community-based forest management
+- Afforestation to sequester carbon and prevent soil erosion
+- MGNREGS integration for tree plantation by rural workers
+- Green India Mission budget: ₹46,000 crore
+
+MISSION 7: NATIONAL MISSION FOR SUSTAINABLE AGRICULTURE (NMSA)
+- Climate-resilient agriculture practices
+- PM-KISAN: Income support to farmers
+- Pradhan Mantri Fasal Bima Yojana (PMFBY): Crop insurance against climate disasters
+- Soil Health Card scheme: Optimal fertilizer use
+- Paramparagat Krishi Vikas Yojana: Organic farming promotion
+
+MISSION 8: NATIONAL MISSION ON STRATEGIC KNOWLEDGE FOR CLIMATE CHANGE
+- Build research capacity on climate change science
+- Indian Network for Climate Change Assessment (INCCA)
+- Funding for climate research institutions (IISc, IITs, ICAR)
+- Climate change science communication to public
+
+INDIA'S NDC (NATIONALLY DETERMINED CONTRIBUTION) TARGETS
+- Reduce emissions intensity of GDP by 45% by 2030 (compared to 2005 levels)
+- Achieve 50% cumulative electric power installed capacity from non-fossil fuel sources by 2030
+- Create additional carbon sink of 2.5–3 billion tonnes CO2 equivalent through forests by 2030
+- Net Zero by 2070
+
+SDG 13 — CLIMATE ACTION CONNECTION
+- SDG 13.1: Strengthen resilience and adaptive capacity to climate hazards
+- SDG 13.2: Integrate climate change measures into national policies
+- SDG 13.3: Improve education and awareness on climate change
+- India reports SDG progress through NITI Aayog's SDG India Index
+
+FLOOD MANAGEMENT IN INDIA
+- National Flood Risk Mitigation Project (NFRMP): Flood risk mapping
+- Central Water Commission (CWC): Flood forecasting for 300+ stations
+- Integrated Flood Management: Embankments, reservoirs, early warning
+- NDMA Flood Guidelines: Community preparedness and evacuation plans
+- Disaster Management Act 2005: Legal framework for flood response
+
+AIR QUALITY IMPROVEMENT
+- National Clean Air Programme (NCAP): 40% reduction in PM2.5 and PM10 by 2026 (base year 2017)
+- CPCB Air Quality Standards: PM2.5 annual average ≤40 µg/m³ (India), WHO recommends ≤5 µg/m³
+- Graded Response Action Plan (GRAP) for Delhi NCR: 4-stage action plan based on AQI
+  - Stage 1 (Poor, AQI 201–300): Mechanized sweeping, water sprinkling
+  - Stage 2 (Very Poor, AQI 301–400): Stop brick kilns, stone crushers
+  - Stage 3 (Severe, AQI 401–450): Stop construction, truck restrictions
+  - Stage 4 (Severe+, AQI >450): School closures, odd-even vehicle restrictions
+- BS-VI fuel standards implemented April 2020 to reduce vehicular pollution

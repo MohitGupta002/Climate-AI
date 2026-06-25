@@ -1,0 +1,93 @@
+Air Quality, Health Impacts and Prevention — India Context
+
+SOURCE: WHO Global Air Quality Guidelines 2021 / CPCB India / Ministry of Environment
+CATEGORY: air_quality_health
+
+WHO AIR QUALITY GUIDELINES (2021) — KEY STANDARDS
+- PM2.5 Annual mean: 5 µg/m³ (WHO) vs 40 µg/m³ (India CPCB standard)
+- PM10 Annual mean: 15 µg/m³ (WHO) vs 60 µg/m³ (India CPCB standard)
+- NO₂ Annual mean: 10 µg/m³ (WHO) vs 40 µg/m³ (India CPCB standard)
+- O₃ Peak 8-hour: 60 µg/m³ (WHO) vs 100 µg/m³ (India CPCB standard)
+
+India's cities frequently exceed CPCB standards, and virtually all major cities exceed WHO standards.
+
+INDIA AIR QUALITY INDEX (AQI) SYSTEM
+The Indian National AQI has 6 categories:
+1. GOOD (0–50): Clean air. No health implications.
+2. SATISFACTORY (51–100): Minor breathing discomfort to sensitive people.
+3. MODERATELY POLLUTED (101–200): Breathing discomfort for asthma/lung/heart patients.
+4. POOR (201–300): Breathing discomfort for most people on prolonged outdoor exposure.
+5. VERY POOR (301–400): Respiratory illness for prolonged exposure. Avoid outdoor exercise.
+6. SEVERE (401–500): Affects healthy people and causes serious health issues for sensitive groups.
+
+MOST POLLUTED CITIES IN INDIA (typical)
+- Delhi NCR: Regularly in VERY POOR to SEVERE category (Oct–Feb)
+- Kanpur, Lucknow: High industrial + vehicular pollution
+- Patna, Varanasi: Crop burning + transport pollution
+- Mumbai: Marine layer traps pollutants; vehicular and industrial
+
+MAJOR POLLUTION SOURCES IN INDIA
+1. Vehicular Emissions: 28% of Delhi's PM2.5
+2. Industry: Power plants, brick kilns, factories (32% of total)
+3. Stubble Burning: Punjab/Haryana crop burning (Oct–Nov peaks)
+4. Construction Dust: Road and building construction
+5. Waste Burning: Open burning of garbage
+
+HEALTH EFFECTS OF AIR POLLUTION
+Short-term exposure (hours/days):
+- Eye, nose, and throat irritation
+- Coughing, sneezing, shortness of breath
+- Aggravation of existing respiratory conditions (asthma, bronchitis)
+- Headaches, dizziness, fatigue
+
+Long-term exposure (years):
+- Chronic respiratory disease (COPD)
+- Lung cancer (classified as Group 1 carcinogen by IARC)
+- Cardiovascular disease — heart attacks, strokes
+- Reduced lung function in children
+- Premature death: India loses ~1.67 million lives annually to air pollution (IHME 2019)
+
+AT-RISK GROUPS
+- Children (developing lungs absorb more pollutants per body weight)
+- Elderly (weakened immune and respiratory systems)
+- Pregnant women (linked to low birth weight, preterm birth)
+- People with asthma, COPD, heart disease, diabetes
+- Outdoor workers
+
+PERSONAL PROTECTION MEASURES
+- Use N95/N99 masks when AQI > 150 (PM-sized particles filtered)
+- Use air purifiers (HEPA + activated carbon) indoors
+- Keep doors and windows closed during high pollution days
+- Avoid morning outdoor exercise (pollution often peaks at night/dawn)
+- Plant indoor air-purifying plants: Peace lily, snake plant, spider plant
+- Hydrate well — helps body flush toxins
+- Monitor AQI daily on SAFAR (System of Air Quality and Weather Forecasting) app or AQI India app
+
+GRADED RESPONSE ACTION PLAN (GRAP) — DELHI NCR
+Implemented by Commission for Air Quality Management (CAQM):
+- Stage I (Poor, AQI 201–300): Road dust management, ban on garbage burning
+- Stage II (Very Poor, AQI 301–400): Ban on stone crushers, diesel generators
+- Stage III (Severe, AQI 401–450): Ban on construction, trucks banned in Delhi
+- Stage IV (Severe+, AQI >450): School closure, 50% government workforce WFH, odd-even vehicle rule
+
+NATIONAL CLEAN AIR PROGRAMME (NCAP)
+- Goal: 40% reduction in PM2.5 and PM10 by 2026 (base year 2017)
+- 131 non-attainment cities targeted
+- Funding: ₹375 crore for state action plans
+- Key actions: Electric vehicles, clean cooking fuel (LPG under PM Ujjwala), industrial compliance
+
+MONITORING NETWORK
+- CPCB operates 800+ continuous ambient air quality monitoring stations
+- SAFAR (IIT Bombay/IITM Pune): Real-time AQI + 3-day forecast for 8 cities
+- AQMS: Automatic monitoring with real-time public data on cpcb.nic.in
+
+FOREST FIRES AND AIR QUALITY
+- Forest fires in Uttarakhand, Himachal Pradesh seasonally spike particulate matter
+- NASA FIRMS provides satellite-based fire detection data
+- State Forest Departments monitor using MODIS and Suomi NPP satellites
+
+INDOOR AIR QUALITY
+- In India, indoor pollution from cooking (biomass burning) kills ~500,000 people/year
+- PM Ujjwala Yojana: Free LPG connection to 9 crore BPL households to replace wood/dung
+- Better cook-stove program: Improved biomass stoves (PMUY Phase 2)
+- Ventilation and kitchen exhausts significantly reduce indoor exposure

@@ -1,0 +1,36 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.3.0
+email-validator==2.1.1
+
+# LLM & AI — compatible version set
+google-generativeai==0.5.4
+langchain==0.2.5
+langchain-community==0.2.5
+langchain-google-genai==1.0.6
+
+# Embeddings & Vector Store
+sentence-transformers==3.0.1
+chromadb==0.5.3
+
+# HTTP & Data
+requests==2.32.3
+httpx==0.27.0
+aiohttp==3.9.5
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# Database
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+
+# Document Processing
+pypdf==4.2.0
+
+# Dev & Testing
+pytest==8.2.2
+pytest-asyncio==0.23.7
